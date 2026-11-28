@@ -62,7 +62,7 @@
 برای به‌روزرسانی ۱٫۰٫۸، نصب‌کنندهٔ ۱٫۰٫۹ را با همان حساب ویندوز اجرا کنید.
 این بسته از همان شناسهٔ نصب و فایل تنظیمات استفاده می‌کند.
 
-1. نصب‌کننده‌ی **NSIS** را از [Releases](https://github.com/DaneshJoy/PersianCalendar/releases/latest) دانلود و اجرا کنید
+1. نصب‌کننده‌ی **NSIS** را از [Releases](https://github.com/merci1381iman-debug/PersianCalendar/releases/latest) دانلود و اجرا کنید
    (`PersianCalendar_1.0.9_x64-setup.exe`).
 2. نصب برای **کاربر جاری** انجام می‌شود و به دسترسی Administrator نیاز ندارد.
 3. برنامه را از منوی Start اجرا کنید.
